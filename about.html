@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!--
+    Name: Valdeena Billups
+    Date: December 3, 2026
+    Description: My About page
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Everything Beauty</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Everything Beauty</h1>
+        <p class="tagline">A little care for your mind, skin, and soul.</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="beauty.html">Beauty Tips</a>
+        <a href="self-care.html">Self-Care</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+
+        <section class="hero">
+            <div class="hero-text">
+                <h2>About Everything Beauty</h2>
+                <p>Everything Beauty was created as a welcoming place for people who enjoy skincare, beauty, self-care, faith, healing, and self-love. The message is simple: beauty is more than appearance, and taking care of yourself is important.</p>
+            </div>
+            <img src="Images/images3.jpg">
+        </section>
+
+        <section>
+            <h2>Our Mission</h2>
+            <p>Our mission is to share helpful information and encouragement that make everyday self-care feel simple and realistic. This website is a starting point for a community built around confidence, growth, and feeling good from the inside out.</p>
+        </section>
+
+        <section>
+            <h2>Contact Us</h2>
+            <p>Have a question or an idea to share? Fill out the form below. You can also email us at
+            <a href="mailto:hello@EverythingBeauty.com">hello@EverythingBeauty.com</a>.</p>
+            <form action="mailto:hello@EverythingBeauty.com" method="post" enctype="text/plain">
+                <label for="visitor-name">Your Name:</label>
+                <input type="text" id="visitor-name" name="name" required>
+
+                <label for="visitor-email">Email Address:</label>
+                <input type="email" id="visitor-email" name="email" required>
+
+                <label for="topic">What would you like to talk about?</label>
+                <select id="topic" name="topic">
+                    <option value="skincare">Skincare</option>
+                    <option value="beauty">Beauty tips</option>
+                    <option value="self-care">Self-care</option>
+                    <option value="other">Something else</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Everything Beauty, by Valdeena Billups</p>
+        <p><a href="index.html">Return to Home</a> |
+        <a href="mailto:hello@EverythingBeauty.com">Email Everything Beauty</a></p>
+    </footer>
+</body>
+</html>
